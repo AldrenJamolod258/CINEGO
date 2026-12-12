@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CineGo – Choose your portal</title>
+<link rel="icon" href="images/logo-mark.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+body{display:flex;flex-direction:column;min-height:100vh}
+.band{background:#d31f28;padding:.5rem 1rem;text-align:center;border-bottom:4px solid var(--acc2)}
+.band img{display:block;margin:0 auto;width:min(220px,60vw);height:auto}
+main{flex:1;width:100%;text-align:center}
+.intro{color:var(--mute);margin:.3rem 0 1.8rem}
+.portals{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.5rem;text-align:left}
+.portals .card{display:flex;flex-direction:column;padding:1.8rem;box-shadow:0 6px 18px #0000001a}
+.portals p{color:var(--mute);flex:1}
+.portals a{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:8px;padding:.8rem;background:var(--acc);color:#fff}
+.portals a.staff{background:var(--acc2);color:#241a14}
+footer{text-align:center;color:var(--mute);border-top:1px solid var(--line);padding:1.4rem;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="band"><h1><img src="images/logo-full.png" alt="CineGo, movie ticket reservation made simple" width="460" height="548"></h1></div>
+<main>
+<h2 style="font-size:2.2rem">Choose your portal</h2>
+<p class="intro">Customers reserve seats and snacks. Staff handle bookings, movies, and sales.</p>
+<div class="portals">
+<section class="card"><h3>Customer</h3><p>Pick a movie, choose your seats, add snacks, then reserve. No account needed.</p><a href="customer.html">Book now</a></section>
+<section class="card"><h3>Staff Panel</h3><p>Accept or deny bookings. The manager also manages movies and snacks and views sales history.</p><a class="staff" href="staff.html">Staff login</a></section>
+</div>
+</main>
+<footer>CineGo © 2026</footer>
+</body>
+</html>
